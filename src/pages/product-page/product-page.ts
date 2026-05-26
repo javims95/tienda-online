@@ -3,14 +3,17 @@ import { customElement, property, state } from "lit/decorators.js";
 import styles from "./product-page.scss";
 
 import { PRODUCTS } from "../../data/products";
-import "../../components/rating-stars/rating-stars"
+import "../../components/rating-stars/rating-stars";
+import "../../components/select/select"
 
 type Product = {
   id: number;
   image: string;
   category: string;
   title: string;
+  description: string;
   price: string;
+  oldPrice?: string | null;
 };
 
 @customElement("product-page")
@@ -51,9 +54,20 @@ export class ProductPagePage extends LitElement {
         <div class="main-container">
           <div class="padding"><img src="${this.product.image}" /></div>
           <div class="main-content padding">
-		 	<h3>${this.product.title}</h3>
-			<app-rating-stars></app-rating-stars>
-		  </div>
+            <h3>${this.product.title}</h3>
+            <app-rating-stars stars="4"></app-rating-stars>
+
+            <div class="price-container">
+              <p class="price">${this.product.price}</p>
+              <p class="old-price">${this.product.oldPrice}</p>
+            </div>
+			<p class="description">${this.product.description}</p>
+			<app-select 
+				labelText="Seleccione una talla"
+				.elements=${["XS", "S", "M", "L", "XL", "XXL" ]}
+			>
+			</app-select>
+          </div>
         </div>
       </div>
     `;

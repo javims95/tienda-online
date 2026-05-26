@@ -8,12 +8,12 @@ type Product = {
   category: string;
   title: string;
   price: string;
+  oldPrice: string | null;
 };
 
 @customElement("app-catalogo-productos")
 export class CatalogoProductos extends LitElement {
-  @property({ type: Array })
-  products: Product[] = [];
+  @property({ type: Array }) products: Product[] = [];
 
   render() {
     return html`

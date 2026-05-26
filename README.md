@@ -1,3 +1,3 @@
 Generar un componente o página:
-`npm run gen component my-button
-npm run gen page home`
+`npm run generate component my-button`
+`npm run generate page home`

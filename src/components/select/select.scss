@@ -1,0 +1,64 @@
+.dropdwon_box {
+  position: relative;
+  width: 300px;
+}
+
+/* SELECT */
+.form-control {
+  width: 100%;
+  padding: 12px 45px 12px 16px;
+
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+
+  background: #fff;
+  font-size: 14px;
+  color: #333;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  cursor: pointer;
+
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+/* hover */
+.form-control:hover {
+  border-color: #bdbdbd;
+}
+
+/* focus estilo tipo bootstrap */
+.form-control:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+}
+
+/* FLECHA */
+.dropdwon_box::after {
+  content: "";
+
+  position: absolute;
+  top: 50%;
+  right: 18px;
+
+  width: 8px;
+  height: 8px;
+
+  border-right: 2px solid #666;
+  border-bottom: 2px solid #666;
+
+  transform: translateY(-50%) rotate(45deg);
+
+  transition: transform 0.25s ease, border-color 0.25s ease;
+
+  pointer-events: none;
+}
+
+/* SOLO CSS: cuando el select tiene foco */
+.dropdwon_box:focus-within::after {
+  transform: translateY(-50%) rotate(-135deg);
+  border-color: #4a90e2;
+}

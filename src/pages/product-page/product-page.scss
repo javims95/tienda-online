@@ -1,19 +1,46 @@
+:host {
+  font-family: "montserrat", sans-serif;
+}
+
 .title {
-	font-size: 30px;
-	font-weight: 600;
-	text-align: center;
-	padding: 20px 0;
+  font-size: 30px;
+  font-weight: 600;
+  text-align: center;
+  padding: 20px 0;
 }
 
 .main-container {
-	display: flex;
+  display: flex;
+  padding: 5rem;
 }
 
 .padding {
-	padding: 20px;
+  padding: 20px;
 }
 
 img {
-	width: 450px;
-    height: auto
+  width: 450px;
+  height: auto;
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+}
+
+.price {
+  margin-right: 10px;
+  font-size: 22px;
+}
+
+.old-price {
+  font-size: 14px;
+  color: #a5a5a5;
+  text-decoration: line-through;
+}
+
+.description {
+	font-size: 16px;
+	line-height: 24px;
+	color: #7a7a7a;
 }
