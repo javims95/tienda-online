@@ -15,6 +15,10 @@ h3 {
   border: 1px solid rgb(217, 217, 217);
   border-radius: 5px;
   text-align: center;
+
+  @media (min-width: 959px) {
+	max-width: 470px;
+  }
 }
 
 .card:hover {

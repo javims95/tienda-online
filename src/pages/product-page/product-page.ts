@@ -4,7 +4,10 @@ import styles from "./product-page.scss";
 
 import { PRODUCTS } from "../../data/products";
 import "../../components/rating-stars/rating-stars";
-import "../../components/select/select"
+import "../../components/select/select";
+import "../../components/quantity-input/quantity-input"
+import "../../components/button/button"
+import "../../components/tabs/tabs"
 
 type Product = {
   id: number;
@@ -52,7 +55,7 @@ export class ProductPagePage extends LitElement {
       <div>
         <div class="title">Detalles del producto</div>
         <div class="main-container">
-          <div class="padding"><img src="${this.product.image}" /></div>
+          <div class="image"><img src="${this.product.image}" /></div>
           <div class="main-content padding">
             <h3>${this.product.title}</h3>
             <app-rating-stars stars="4"></app-rating-stars>
@@ -61,14 +64,31 @@ export class ProductPagePage extends LitElement {
               <p class="price">${this.product.price}</p>
               <p class="old-price">${this.product.oldPrice}</p>
             </div>
-			<p class="description">${this.product.description}</p>
-			<app-select 
-				labelText="Seleccione una talla"
-				.elements=${["XS", "S", "M", "L", "XL", "XXL" ]}
-			>
-			</app-select>
+            <p class="description">${this.product.description}</p>
+            <div class="select-container">
+              <app-select
+                labelText="Seleccione una talla"
+                .elements=${["XS", "S", "M", "L", "XL", "XXL"]}
+              >
+              </app-select>
+              <app-select
+                labelText="Seleccione un color"
+                .elements=${[
+                  "Rojo",
+                  "Verde",
+                  "Negro",
+                  "Azul",
+                  "Camuflaje",
+                  "Leopardo",
+                ]}
+              >
+              </app-select>
+            </div>
+			<app-quantity-input></app-quantity-input>
+			<app-button text="Añadir al carrito" type="cart"></app-button>
           </div>
         </div>
+		<app-tabs></app-tabs>
       </div>
     `;
   }

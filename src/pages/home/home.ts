@@ -6,7 +6,7 @@ import "../../components/nav/nav";
 import "../../components/banner/banner";
 import "../../components/catalogo-productos/catalogo-productos";
 import { FEATURE_PRODUCTS } from "../../data/products";
-import "../../components/servicios/servicios"
+import "../../components/card-services/card-services"
 
 @customElement("home-page")
 export class HomePage extends LitElement {

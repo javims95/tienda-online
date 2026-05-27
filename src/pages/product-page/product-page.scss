@@ -11,16 +11,25 @@
 
 .main-container {
   display: flex;
+  justify-content: center;
   padding: 5rem;
+}
+
+.image {
+	width: min-content;
+}
+
+img {
+  width: 450px;
+  height: auto;
 }
 
 .padding {
   padding: 20px;
 }
 
-img {
-  width: 450px;
-  height: auto;
+.main-content {
+	width: 40%;
 }
 
 .price-container {
@@ -43,4 +52,10 @@ img {
 	font-size: 16px;
 	line-height: 24px;
 	color: #7a7a7a;
+	margin-top: 0;
+}
+
+.select-container {
+	display: flex;
+	gap: 25px;
 }
