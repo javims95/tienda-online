@@ -2,6 +2,7 @@ import { LitElement, html, css, unsafeCSS } from "lit";
 import { customElement, state } from "lit/decorators.js";
 
 import styles from "./tabs.scss";
+import "../rating-stars/rating-stars"
 
 @customElement("app-tabs")
 export class Tabs extends LitElement {
@@ -53,6 +54,9 @@ export class Tabs extends LitElement {
               <h2>Reseñas</h2>
 
               <p>No hay reseñas todavía</p>
+              <p class="rating-text">Tu valoración</p>
+			  <app-rating-stars canSelect=${true}></app-rating-stars>
+			  <textarea id="rating-message" cols="5"></textarea>
               <p>
                 Hover effects, scroll-triggered animations, glassmorphism cards,
                 reusable buttons, and more.
