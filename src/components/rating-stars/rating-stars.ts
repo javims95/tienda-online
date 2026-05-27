@@ -5,14 +5,11 @@ import styles from "./rating-stars.scss";
 
 @customElement("app-rating-stars")
 export class RatingStars extends LitElement {
-  @property({ type: Number })
-  stars = 0;
+  @property({ type: Number }) stars = 0;
+  @property({ type: Boolean }) canSelect = false;
+  @property({ type: Boolean }) showCount = false;
 
-  @property({ type: Boolean })
-  canSelect = false;
-
-  @state()
-  hoverRating = 0;
+  @state() hoverRating = 0;
 
   setRating(value: number) {
     if (!this.canSelect) return;
@@ -54,12 +51,14 @@ export class RatingStars extends LitElement {
 
         ${this.canSelect
           ? ""
-          : html`
-              <div class="rating__number">
-                <span class="rating__score">${this.stars}</span>
-                <span class="rating__reviews">(1346)</span>
-              </div>
-            `}
+          : !this.showCount
+            ? ""
+            : html`
+                <div class="rating__number">
+                  <span class="rating__score">${this.stars}</span>
+                  <span class="rating__reviews">(1346)</span>
+                </div>
+              `}
       </div>
     `;
   }

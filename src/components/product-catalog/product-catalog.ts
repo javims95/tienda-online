@@ -1,6 +1,6 @@
 import { LitElement, html, css, unsafeCSS } from "lit";
 import { customElement, property } from "lit/decorators.js";
-import styles from "./catalogo-productos.scss";
+import styles from "./product-catalog.scss";
 
 type Product = {
   id: number;
@@ -11,7 +11,7 @@ type Product = {
   oldPrice: string | null;
 };
 
-@customElement("app-catalogo-productos")
+@customElement("app-product-catalog")
 export class CatalogoProductos extends LitElement {
   @property({ type: Array }) products: Product[] = [];
 

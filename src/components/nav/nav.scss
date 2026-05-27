@@ -1,13 +1,20 @@
+:host {
+  font-family: "montserrat", sans-serif;
+}
+
 /* ─── CodePen body reset — make the demo fill the preview ─── */
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
   background: #0e0e0e;
   min-height: 100vh;
-  font-family: ui-sans-serif, system-ui, sans-serif;
 }
 
-/* ─── "See all 6 on codefronts.com" strip — above the demo ─── */
+.nav-container  {
+	display: flex;
+	justify-content: space-between;
+}
+
 .cf-more-strip {
   display: flex;
   align-items: center;
@@ -43,44 +50,6 @@ body {
   border-bottom: 1px dotted rgba(0, 0, 0, 0.4);
 }
 
-/* ─── Branding ribbon — pill, fixed bottom-right ─── */
-.cf-credit {
-  position: fixed;
-  bottom: 14px;
-  right: 14px;
-  z-index: 99999;
-  font: 600 11px/1 ui-monospace, 'SF Mono', 'Consolas', monospace;
-  letter-spacing: 0.06em;
-  text-decoration: none;
-  padding: 8px 12px;
-  border-radius: 999px;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  transition: color .2s, background .2s, transform .2s, border-color .2s;
-}
-.cf-credit:hover { transform: translateY(-1px); }
-.cf-credit-dark {
-  color: rgba(255, 255, 255, 0.75);
-  background: rgba(0, 0, 0, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-}
-.cf-credit-dark:hover {
-  color: #fff;
-  background: rgba(0, 0, 0, 0.85);
-  border-color: rgba(255, 255, 255, 0.2);
-}
-.cf-credit-light {
-  color: rgba(0, 0, 0, 0.75);
-  background: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(0, 0, 0, 0.08);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-}
-.cf-credit-light:hover {
-  color: #000;
-  background: #fff;
-  border-color: rgba(0, 0, 0, 0.16);
-}
-
 /* ════════════════════════════════════════════════════════════════════
    Demo CSS below — mm-dea scope
    ════════════════════════════════════════════════════════════════════ */
@@ -90,7 +59,6 @@ body {
    a red background tint, pulsing live dot, fire-glow box-shadow.
    The promo ticker animates an infinite horizontal scroll. Everything
    scoped under .mm-dea so the dark palette / fire glow doesn't leak. */
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Syne+Mono&family=Outfit:wght@200;300;400;500;600&display=swap');
 
 .mm-dea {
   --mm-dea-void: #0e0e0e;
@@ -679,7 +647,6 @@ body {
   .mm-dea .mega-regular,
   .mm-dea .mega-deals {
     grid-template-columns: 1fr;
-    min-width: calc(100vw - 24px);
   }
   .mm-dea .deals-hero { min-height: 0; border-right: 0; border-bottom: 1px solid rgba(255, 48, 48, 0.2); }
   .mm-dea .deal-col,

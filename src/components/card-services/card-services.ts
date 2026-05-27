@@ -4,7 +4,7 @@ import styles from "./card-services.scss";
 
 import gear from "../../assets/svg/gear.svg"
 
-@customElement("app-servicios")
+@customElement("app-card-services")
 export class Servicios extends LitElement {
   render() {
     return html`

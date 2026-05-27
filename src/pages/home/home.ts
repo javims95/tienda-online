@@ -4,7 +4,7 @@ import { customElement, property } from "lit/decorators.js";
 import styles from "../home/home.scss";
 import "../../components/nav/nav";
 import "../../components/banner/banner";
-import "../../components/catalogo-productos/catalogo-productos";
+import "../../components/product-catalog/product-catalog";
 import { FEATURE_PRODUCTS } from "../../data/products";
 import "../../components/card-services/card-services"
 
@@ -16,8 +16,8 @@ export class HomePage extends LitElement {
       <app-banner></app-banner>
 
       <main>
-        <app-catalogo-productos .products=${FEATURE_PRODUCTS}></app-catalogo-productos>
-		<app-servicios></app-servicios>
+        <app-product-catalog .products=${FEATURE_PRODUCTS}></app-product-catalog>
+		<app-card-services></app-card-services>
       </main>
     `;
   }
