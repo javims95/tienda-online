@@ -1,0 +1,127 @@
+%visually-hidden {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  margin: -1px;
+}
+[type="checkbox"] {
+  appearance: none;
+  touch-action: manipulation;
+  display: inline-block;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1em;
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+  vertical-align: baseline;
+  transition: all 120ms ease-in-out;
+  font-family: inherit;
+  @extend %visually-hidden;
+
+  & + label {
+    cursor: pointer;
+    appearance: none;
+    user-select: none;
+    font-weight: 500;
+    color: inherit;
+    touch-action: manipulation;
+    font-size: 1em;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+    height: 1em;
+    color: inherit;
+    transition: all 120ms ease-in-out;
+    font-family: inherit;
+    transform: translate3d(0, 0, 0);
+    display: block;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    text-align: left;
+    margin-right: auto;
+
+    &::before {
+      font-size: 1em;
+      font-size: inherit;
+      font-family: inherit;
+      position: relative;
+      margin: 0;
+      line-height: 1;
+      content: "";
+      display: inline-block;
+      width: 1.125em;
+      height: 1.125em;
+      background-color: #f1f5f9;
+      border-radius: 0.325em;
+      border: 1px solid #cad5e2;
+      box-shadow:
+        0 4px 4px -2px rgba(#1d293d, 0.125),
+        0 2px 2px -2px rgba(#1d293d, 0.2);
+      cursor: pointer;
+      user-select: none;
+      touch-action: manipulation;
+      font-size: 1em;
+      line-height: 1;
+      margin-right: 0.5em;
+      margin-top: -1px;
+      vertical-align: middle;
+      transition: all 120ms ease-in-out;
+      font-family: inherit;
+      transform: translate3d(0, 0, 0);
+      outline: solid 0 transparent;
+      outline-offset: 0;
+      background-origin: center center;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: 0 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M30.854,8.146l-3-3c-.195-.195-.512-.195-.707,0l-15.646,15.646-6.646-6.646c-.195-.195-.512-.195-.707,0l-3,3c-.195,.195-.195,.512,0,.707l10,10c.098,.098,.226,.146,.354,.146s.256-.049,.354-.146L30.854,8.854c.195-.195,.195-.512,0-.707Z' fill='%23ffffff'%3E%3C/path%3E%3C/g%3E%3C/svg%3E");
+    }
+  }
+
+  &:focus,
+  &:hover {
+    & + label {
+      &::before {
+        background-color: #e2e8f0;
+      }
+    }
+  }
+
+  &:focus {
+    & + label::before {
+      outline-color: #51a2ff;
+      outline-color: #8ec5ff;
+      outline-offset: 4px;
+      outline-width: 3px;
+    }
+  }
+
+  &:hover {
+    cursor: pointer;
+  }
+
+  &:checked {
+    & + label {
+      &::before {
+        background-color: #51a2ff;
+        background-color: #2b7fff !important;
+        border-color: #155dfc;
+        border-color: #2b7fff;
+        background-size: 80% !important;
+        box-shadow:
+          0 4px 4px -2px rgba(#2b7fff, 0.5),
+          0 2px 2px -2px rgba(#2b7fff, 0.7);
+      }
+    }
+  }
+}

@@ -421,15 +421,7 @@ export class Nav extends LitElement {
           </ul>
           <ul class="nav-bar" role="menubar">
             <li class="nav-item" role="none">
-              <button
-                type="button"
-                class="nav-trigger"
-                role="menuitem"
-                aria-haspopup="true"
-                aria-expanded="false"
-              >
-                Login
-              </button>
+              <a href="./login" class="nav-trigger"> Login </a>
             </li>
             <li class="nav-item" role="none">
               <button

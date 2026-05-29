@@ -2,6 +2,7 @@ import { Router } from "@vaadin/router";
 
 import "./pages/home/home";
 import "./pages/product-page/product-page";
+import "./pages/login/login"
 
 window.addEventListener("DOMContentLoaded", () => {
   const outlet = document.querySelector("#app");
@@ -18,6 +19,10 @@ window.addEventListener("DOMContentLoaded", () => {
     {
       path: "/producto/:id",
       component: "product-page",
+    },
+    {
+      path: "/login",
+      component: "login-page",
     },
   ]);
 });

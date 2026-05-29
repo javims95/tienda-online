@@ -55,23 +55,24 @@ import styles from './${name}.scss';
 
 @customElement('app-${name}')
 export class ${className} extends LitElement {
-
-  render() {
+	
+render() {
     return html\`
-      <p>${name} component 🚀</p>
+	<p>${name} component 🚀</p>
     \`;
-  }
+	}
 	static styles = css\`
 	\${unsafeCSS(styles)}
   \`;
-}
-`;
+  }
+  `;
 }
 
 if (type === 'page') {
 	tsTemplate = `
-import { LitElement, html } from 'lit';
-import { customElement } from 'lit/decorators.js';
+import { LitElement, css, html, unsafeCSS } from "lit";
+import { customElement } from "lit/decorators.js";
+import styles from './${name}.scss';
 
 @customElement('${name}-page')
 export class ${className}Page extends LitElement {
@@ -81,6 +82,10 @@ export class ${className}Page extends LitElement {
       <h1>${name} page 📄</h1>
     \`;
   }
+
+  static styles = css\`
+    \${unsafeCSS(styles)}
+  \`;
 }
 `;
 }
